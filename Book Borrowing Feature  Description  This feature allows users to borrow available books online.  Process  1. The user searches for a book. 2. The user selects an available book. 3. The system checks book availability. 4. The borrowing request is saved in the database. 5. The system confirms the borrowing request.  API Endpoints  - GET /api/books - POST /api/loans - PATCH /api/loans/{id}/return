@@ -1,0 +1,19 @@
+Book Borrowing Feature
+
+Description
+
+This feature allows users to borrow available books online.
+
+Process
+
+1. The user searches for a book.
+2. The user selects an available book.
+3. The system checks book availability.
+4. The borrowing request is saved in the database.
+5. The system confirms the borrowing request.
+
+API Endpoints
+
+- GET /api/books
+- POST /api/loans
+- PATCH /api/loans/{id}/return
